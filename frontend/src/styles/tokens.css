@@ -1,0 +1,75 @@
+:root {
+  /* Cores base — extraídas do estilo de referência (dark navy + verde neon) */
+  --bg-base: #031011;         /* fundo principal, azul-marinho quase preto */
+  --bg-card: #031011;         /* verde muito escuro dos cards */
+  --bg-card-hover: #031011;
+  --bg-input: #031011;
+
+  --accent: #34ef5e;          /* verde neon principal (CTAs, destaques) */
+  --accent-dim: #1f9e42;      /* verde neon apagado (hover secundário) */
+  --accent-glow: rgba(52, 239, 94, 0.35);
+
+  --border-subtle: rgba(52, 239, 94, 0.14);
+  --border-card: rgba(52, 239, 94, 0.1);
+
+  --text-primary: #f4f7f5;
+  --text-secondary: #9fb3a8;
+  --text-muted: #61756a;
+
+  --danger: #ef4444;
+  --warning: #f5b73d;
+
+  /* Tipografia */
+  --font-display: 'Space Grotesk', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, sans-serif;
+
+  /* Espaçamento */
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.5rem;
+  --space-2xl: 4rem;
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+
+  --shadow-glow: 0 0 40px var(--accent-glow);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent-glow);
+}
+
+/* Foco visível para acessibilidade de teclado */
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
